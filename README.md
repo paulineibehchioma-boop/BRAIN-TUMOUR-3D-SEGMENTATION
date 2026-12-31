@@ -186,11 +186,11 @@ Notebook 03 also builds an interactive 3D view (Expert on the left, my model on 
 
 If you use this work, please cite it as:
 
-> [YOUR NAME]. (2026). *3D Brain Tumour Segmentation on MRI*. [GITHUB REPOSITORY URL].
+> [IBEH PAULINE CHIOMA]. (2026). *3D Brain Tumour Segmentation on MRI*. [[GITHUB REPOSITORY URL](https://github.com/paulineibehchioma-boop/BRAIN-TUMOUR-3D-SEGMENTATION)].
 
 The code is released under the MIT licence (see `LICENSE`). That licence covers my code only. The dataset keeps its own terms.
 
-**Contact:** [YOUR NAME], [YOUR EMAIL]
+**Contact:** [IBEH PAULINE CHIOMA], [paulineibehchioma@gmail.com]
 
 ---
 
